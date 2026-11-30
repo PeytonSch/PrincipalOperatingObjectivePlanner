@@ -185,6 +185,8 @@
 ["n14261901125","t",40.74912,-111.81883,{"wheelchair":"yes","amenity":"toilets"}],
 ["n14307291452","w",40.72905,-111.80619,{"access":"yes","bottle":"yes","amenity":"drinking_water"}],
 ["n14334090781","w",40.593,-111.88815,{"access":"yes","bottle":"no","seasonal":"yes","amenity":"drinking_water"}],
+["n14412612632","w",40.79025,-111.86971,{"operator":"Salt Lake City","access":"yes","bottle":"yes","seasonal":"yes","amenity":"drinking_water"}],
+["n14412950807","t",40.78976,-111.87009,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n1611689082","w",40.66043,-111.88773,{"amenity":"drinking_water"}],
 ["n1695357236","t",40.76881,-111.8893,{"fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n1717938429","w",40.57064,-111.70092,{"amenity":"drinking_water"}],

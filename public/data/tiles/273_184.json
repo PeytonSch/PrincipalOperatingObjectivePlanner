@@ -18,5 +18,5 @@
 ["w1434445979","t",46.51202,-87.53676,{"amenity":"toilets"}],
 ["w1567184848","t",46.53274,-87.69503,{"access":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w428717702","t",46.51271,-87.60263,{"amenity":"toilets"}],
-["w706405486","t",46.51128,-87.66089,{"amenity":"toilets"}]
+["w706405486","t",46.51131,-87.66091,{"access":"yes","amenity":"toilets"}]
 ]}

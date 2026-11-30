@@ -567,7 +567,7 @@
 ["n14065368526","t",45.55369,-73.58954,{"wheelchair":"no","amenity":"toilets"}],
 ["n14067262904","w",45.5139,-73.5808,{"operator":"City of Montreal","fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","seasonal":"yes","amenity":"drinking_water"}],
 ["n14067262905","w",45.51677,-73.5857,{"operator":"City of Montreal","fee":"no","access":"yes","wheelchair":"yes","seasonal":"yes","amenity":"drinking_water"}],
-["n14067262906","w",45.51484,-73.58328,{"operator":"City of Montreal","fee":"no","access":"yes","wheelchair":"yes","bottle":"no","seasonal":"yes","amenity":"drinking_water"}],
+["n14067262906","w",45.51484,-73.58328,{"operator":"Ville de Montréal","fee":"no","access":"yes","wheelchair":"yes","bottle":"no","seasonal":"yes","amenity":"drinking_water"}],
 ["n14078741469","t",45.50009,-73.56768,{"amenity":"toilets"}],
 ["n14078744900","t",45.50047,-73.56817,{"amenity":"toilets"}],
 ["n14078987954","t",45.5088,-73.55151,{"wheelchair":"yes","amenity":"toilets"}],

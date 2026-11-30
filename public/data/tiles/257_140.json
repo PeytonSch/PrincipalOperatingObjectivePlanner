@@ -8,6 +8,7 @@
 ["n12277920983","w",38.56615,-109.55001,{"fee":"no","amenity":"drinking_water"}],
 ["n1231721834","w",38.77443,-109.58689,{"amenity":"drinking_water"}],
 ["n12849067101","w",38.96349,-109.72313,{"amenity":"drinking_water"}],
+["n14414811096","t",38.69872,-109.6798,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n4815571649","t",38.57296,-109.55022,{"operator":"Moab Information Center","opening_hours":"Mo-Su 08:00-21:00","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n4815667639","w",38.61648,-109.61983,{"amenity":"drinking_water"}],
 ["n492030733","t",38.61645,-109.61981,{"fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],

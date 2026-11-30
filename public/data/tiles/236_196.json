@@ -222,7 +222,7 @@
 ["n6553429547","t",28.4029,-81.54797,{"amenity":"toilets"}],
 ["n6562303389","t",28.35432,-81.56115,{"wheelchair":"yes","amenity":"toilets"}],
 ["n6562303390","t",28.3545,-81.56235,{"operator":"Disney Parks and Resorts","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["n6562303627","w",28.35439,-81.56116,{"amenity":"drinking_water"}],
+["n6562303627","w",28.35439,-81.56116,{"indoor":"no","amenity":"drinking_water"}],
 ["n6562303628","w",28.35441,-81.5623,{"fee":"no","access":"customers","bottle":"yes","seasonal":"no","indoor":"no","amenity":"drinking_water"}],
 ["n6941112387","w",28.37367,-81.55063,{"amenity":"drinking_water"}],
 ["n6941112388","w",28.37163,-81.54879,{"amenity":"drinking_water"}],

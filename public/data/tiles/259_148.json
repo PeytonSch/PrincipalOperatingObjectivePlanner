@@ -63,7 +63,7 @@
 ["n13348391550","t",39.76078,-105.68248,{"access":"yes","amenity":"toilets"}],
 ["n13709107657","t",39.6076,-105.94349,{"amenity":"toilets"}],
 ["n13727988260","t",39.70085,-105.70686,{"access":"yes","amenity":"toilets"}],
-["n13727988273","t",39.71498,-105.69549,{"access":"yes","amenity":"toilets"}],
+["n13727988273","t",39.71498,-105.69549,{"fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n1374736486","t",39.67858,-105.65807,{"operator":"US Forest Service","fee":"no","wheelchair":"no","amenity":"toilets"}],
 ["n1374736487","w",39.6786,-105.65795,{"amenity":"drinking_water"}],
 ["n1436966887","t",39.96182,-105.51066,{"fee":"no","unisex":"no","toilets:disposal":"flush","amenity":"toilets"}],

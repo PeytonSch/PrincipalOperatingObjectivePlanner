@@ -119,7 +119,7 @@
 ["w65033574","t",40.838,-89.65817,{"amenity":"toilets"}],
 ["w65808218","t",40.70903,-89.62358,{"operator":"Corn Stock Theatre","access":"customers","amenity":"toilets"}],
 ["w65811993","t",40.70896,-89.62362,{"operator":"Corn Stock Theatre","access":"customers","amenity":"toilets"}],
-["w65821506","t",40.7047,-89.62214,{"amenity":"toilets"}],
+["w65821506","t",40.7047,-89.62214,{"opening_hours":"Apr 15-Oct 15","access":"permissive","amenity":"toilets"}],
 ["w65893355","t",40.57504,-89.72221,{"fee":"no","access":"permissive","toilets:disposal":"flush","amenity":"toilets"}],
 ["w65896099","t",40.5746,-89.72456,{"access":"permissive","wheelchair":"limited","changing_table":"no","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["w943368600","t",40.70943,-89.53752,{"access":"permissive","toilets:disposal":"flush","amenity":"toilets"}],

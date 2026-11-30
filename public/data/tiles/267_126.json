@@ -15,6 +15,7 @@
 ["n13011205378","w",43.5685,-116.52922,{"name":"Little John Water Fountain","amenity":"drinking_water"}],
 ["n13912784527","t",43.86955,-116.56861,{"amenity":"toilets"}],
 ["n13962765917","t",43.53852,-116.55775,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14415634129","w",43.70979,-116.62333,{"fee":"no","access":"yes","wheelchair":"limited","bottle":"yes","indoor":"no","amenity":"drinking_water"}],
 ["n253995096","t",43.58784,-116.58468,{"amenity":"toilets"}],
 ["n4846825212","w",43.63575,-116.67012,{"amenity":"drinking_water"}],
 ["n4846825213","w",43.63552,-116.66881,{"amenity":"drinking_water"}],

@@ -20,6 +20,7 @@
 ["n14178237008","w",37.52643,-120.85205,{"operator":"California State University, Stanislaus","fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","seasonal":"no","indoor":"no","amenity":"drinking_water"}],
 ["n14178237011","w",37.52832,-120.85329,{"operator":"California State University, Stanislaus","fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","seasonal":"no","indoor":"no","amenity":"drinking_water"}],
 ["n14178237012","w",37.52785,-120.85101,{"operator":"California State University, Stanislaus","fee":"no","access":"yes","wheelchair":"yes","bottle":"no","seasonal":"no","indoor":"no","amenity":"drinking_water"}],
+["n14427480443","t",37.61464,-120.93065,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n5184228523","t",37.81145,-120.71391,{"amenity":"toilets"}],
 ["n5340289000","t",37.97662,-120.50512,{"amenity":"toilets"}],
 ["n5340289005","t",37.97888,-120.50529,{"amenity":"toilets"}],

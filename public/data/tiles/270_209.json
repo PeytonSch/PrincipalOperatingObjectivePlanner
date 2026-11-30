@@ -27,7 +27,7 @@
 ["n14378089237","t",45.15061,-75.44992,{"operator":"City of Ottawa","opening_hours":"05:00-23:00","fee":"no","access":"yes","unisex":"yes","toilets:disposal":"chemical","seasonal":"yes","amenity":"toilets"}],
 ["n4322301152","t",45.32877,-75.20634,{"amenity":"toilets"}],
 ["n4842270563","t",45.4655,-75.44962,{"operator":"City of Ottawa","fee":"no","access":"yes","wheelchair":"no","changing_table":"no","seasonal":"yes","amenity":"toilets"}],
-["n4842270573","t",45.36512,-75.46417,{"operator":"City of Ottawa","fee":"no","access":"yes","wheelchair":"no","changing_table":"no","seasonal":"May-Oct","amenity":"toilets"}],
+["n4842270573","t",45.36512,-75.46417,{"operator":"City of Ottawa","fee":"no","access":"yes","wheelchair":"no","changing_table":"no","seasonal":"summer","amenity":"toilets"}],
 ["n5119786878","t",45.45959,-75.48344,{"fee":"no","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n5502171925","t",45.43561,-75.23735,{"access":"yes","wheelchair":"no","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n5779401773","t",45.45782,-75.46971,{"operator":"City of Ottawa","toilets:disposal":"pitlatrine","seasonal":"yes","amenity":"toilets"}],

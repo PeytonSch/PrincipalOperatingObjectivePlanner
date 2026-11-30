@@ -1,6 +1,5 @@
 {"p":[
 ["n10665723571","t",43.05958,-70.80415,{"fee":"no","access":"yes","amenity":"toilets"}],
-["n10888687989","t",43.03936,-70.92692,{"amenity":"toilets"}],
 ["n10944766368","w",43.03963,-70.89286,{"amenity":"water_point"}],
 ["n10944766371","w",43.04008,-70.89351,{"bottle":"yes","amenity":"drinking_water","man_made":"drinking_fountain"}],
 ["n10959821278","w",43.25023,-70.59438,{"amenity":"drinking_water"}],
@@ -63,6 +62,7 @@
 ["n9709362173","w",43.04038,-70.89295,{"amenity":"water_point"}],
 ["n9709362174","w",43.04039,-70.89437,{"amenity":"water_point"}],
 ["n9709382227","w",43.04037,-70.89329,{"amenity":"water_point"}],
+["w1056644489","t",43.04004,-70.89353,{"amenity":"toilets"}],
 ["w1056644501","t",43.03998,-70.89586,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w1178170763","t",43.04008,-70.89354,{"operator":"Town of Stratham","fee":"no","access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","indoor":"room","amenity":"toilets"}],
 ["w1178170764","t",43.04005,-70.89349,{"operator":"Town of Stratham","fee":"no","access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","indoor":"room","amenity":"toilets"}],
@@ -72,6 +72,7 @@
 ["w1410840250","t",43.13469,-70.93056,{"access":"yes","changing_table":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1410840252","t",43.13442,-70.92977,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1576736149","t",43.11229,-70.79638,{"amenity":"toilets"}],
+["w1585932160","t",43.03937,-70.92693,{"operator":"New Hampshire Fish and Game Department","amenity":"toilets"}],
 ["w188161899","t",43.25028,-70.59432,{"amenity":"toilets"}],
 ["w217487549","t",43.04322,-70.71318,{"wheelchair":"yes","amenity":"toilets"}],
 ["w228621556","t",43.0677,-70.6918,{"amenity":"toilets"}],

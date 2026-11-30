@@ -157,7 +157,7 @@
 ["n477197970","t",48.40926,-123.34419,{"amenity":"toilets"}],
 ["n4921014411","w",48.41204,-123.37834,{"amenity":"drinking_water"}],
 ["n4949740727","t",48.12105,-123.43029,{"opening_hours":"Mo-Th,Su 06:30-21:30; Fr-Sa 06:30-22:00","access":"customers","wheelchair":"no","toilets:disposal":"flush","amenity":"toilets"}],
-["n4949762491","t",48.12056,-123.42879,{"amenity":"toilets"}],
+["n4949762491","t",48.12056,-123.42879,{"wheelchair":"yes","amenity":"toilets"}],
 ["n4974764895","t",48.46474,-123.4684,{"amenity":"toilets"}],
 ["n4988923440","w",48.42269,-123.36858,{"amenity":"drinking_water"}],
 ["n4991628966","t",48.1209,-123.43169,{"access":"customers","amenity":"toilets"}],

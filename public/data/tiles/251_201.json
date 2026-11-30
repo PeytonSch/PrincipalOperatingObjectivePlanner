@@ -9,7 +9,7 @@
 ["n12229787340","w",35.95818,-79.42118,{"amenity":"drinking_water"}],
 ["n12596675066","t",35.87623,-79.06716,{"name":"Southern Community Park Bathrooms","description":"Gendered public toilets with water fountain outside.","amenity":"toilets"}],
 ["n14206302862","t",35.91069,-79.0528,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["n14206352342","t",35.91076,-79.05348,{"access":"pulic","toilets:disposal":"flush","amenity":"toilets"}],
+["n14206352342","t",35.91076,-79.05348,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14206352343","t",35.91061,-79.0533,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14206352344","t",35.91065,-79.05378,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14206372353","t",35.91119,-79.05226,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],

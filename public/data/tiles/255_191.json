@@ -6,6 +6,7 @@
 ["n12855658280","w",37.9825,-84.48107,{"amenity":"drinking_water"}],
 ["n13283344621","w",37.98843,-84.42905,{"fee":"no","access":"yes","bottle":"yes","indoor":"no","amenity":"drinking_water"}],
 ["n13932134707","t",37.56542,-84.25695,{"amenity":"toilets"}],
+["n14434197851","w",37.96917,-84.48677,{"amenity":"drinking_water"}],
 ["n2345589204","t",37.73784,-84.46978,{"amenity":"toilets"}],
 ["n2939054256","t",37.8992,-84.26544,{"amenity":"toilets"}],
 ["n5072625395","t",37.59619,-84.31217,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
@@ -18,6 +19,7 @@
 ["w1390750038","t",37.98341,-84.47988,{"access":"yes","amenity":"toilets"}],
 ["w1525003255","t",37.74016,-84.24982,{"access":"yes","amenity":"toilets"}],
 ["w1525003256","t",37.73677,-84.25519,{"access":"yes","amenity":"toilets"}],
+["w402298618","t",37.96919,-84.48677,{"access":"yes","amenity":"toilets"}],
 ["w848671297","t",37.8322,-84.35147,{"name":"Grist Mill Restrooms","amenity":"toilets"}],
 ["w863985870","t",37.74693,-84.30531,{"amenity":"toilets"}]
 ]}

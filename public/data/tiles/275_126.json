@@ -79,6 +79,7 @@
 ["w1271292784","t",47.71633,-116.78531,{"amenity":"toilets"}],
 ["w1316836704","t",47.62729,-116.68046,{"access":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1334923984","t",47.8199,-116.52282,{"access":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["w1343009228","t",47.67743,-116.80019,{"amenity":"toilets"}],
 ["w1352265575","t",47.89294,-116.88631,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1384396496","t",47.70283,-116.9903,{"amenity":"toilets"}],
 ["w1411347328","t",47.529,-116.79806,{"access":"customers","amenity":"toilets"}],

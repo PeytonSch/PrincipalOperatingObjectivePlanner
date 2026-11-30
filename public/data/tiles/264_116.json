@@ -11,6 +11,7 @@
 ["w1028543253","t",42.23781,-121.77848,{"access":"unknown","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1038828718","t",42.12622,-121.82466,{"amenity":"toilets"}],
 ["w121407660","t",42.41478,-121.54982,{"name":"Switchback Hill Trailhead","operator":"Oregon State Parks","fee":"no","amenity":"toilets"}],
+["w1312724170","t",42.31422,-121.94246,{"fee":"no","access":"yes","wheelchair":"yes","changing_table":"no","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1384146897","t",42.25651,-121.78448,{"name":"MEN'S","indoor":"level","amenity":"toilets"}],
 ["w1384146898","t",42.2565,-121.78473,{"name":"WOMAN'S","indoor":"level","amenity":"toilets"}],
 ["w779244570","t",42.23276,-121.80898,{"amenity":"toilets"}],

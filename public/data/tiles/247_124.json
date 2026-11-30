@@ -1001,7 +1001,7 @@
 ["w1444426634","t",33.73472,-117.99949,{"operator":"Orange County Transportation Authority","amenity":"toilets"}],
 ["w1453944796","t",33.73469,-117.79467,{"access":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1458350832","t",33.65654,-117.91454,{"toilets:disposal":"flush","amenity":"toilets"}],
-["w1464488817","t",33.80616,-117.9181,{"amenity":"toilets"}],
+["w1464488817","t",33.80616,-117.9181,{"name":"Take a Break Rest Stop","amenity":"toilets"}],
 ["w1471403282","t",33.57905,-117.61246,{"amenity":"toilets"}],
 ["w1471403334","t",33.57922,-117.61351,{"amenity":"toilets"}],
 ["w1471403340","t",33.57823,-117.61286,{"amenity":"toilets"}],

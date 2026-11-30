@@ -49,6 +49,7 @@
 ["n14287535668","t",39.09443,-84.53896,{"access":"customers","wheelchair":"no","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n14296973934","t",39.37432,-84.71481,{"amenity":"toilets"}],
 ["n14361321108","w",39.1779,-84.57074,{"amenity":"drinking_water"}],
+["n14420436452","w",39.11089,-84.51013,{"fee":"no","bottle":"yes","indoor":"no","amenity":"drinking_water"}],
 ["n1584052113","w",39.27798,-84.74938,{"amenity":"drinking_water"}],
 ["n1663266086","t",39.31724,-84.57544,{"amenity":"toilets"}],
 ["n1663266187","t",39.31574,-84.57276,{"amenity":"toilets"}],

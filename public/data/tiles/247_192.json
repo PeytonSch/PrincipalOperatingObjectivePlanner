@@ -36,6 +36,7 @@
 ["w1505160972","t",33.79236,-83.7109,{"amenity":"toilets"}],
 ["w285363405","t",33.9102,-83.85275,{"amenity":"toilets"}],
 ["w372779280","t",33.64365,-83.58624,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w390900462","t",33.95717,-83.98867,{"opening_hours":"sunrise-sunset","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w39402206","t",33.58028,-83.57725,{"amenity":"toilets"}],
 ["w398845653","t",33.8938,-83.95877,{"fee":"no","unisex":"yes","amenity":"toilets"}],
 ["w546794280","t",33.98108,-83.89656,{"amenity":"toilets"}],

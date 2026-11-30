@@ -93,6 +93,8 @@
 ["n14314275844","t",39.15898,-76.72433,{"fee":"no","changing_table":"yes","amenity":"toilets"}],
 ["n14393408701","t",39.32887,-76.78481,{"access":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n14407301845","w",39.29447,-76.78619,{"amenity":"drinking_water"}],
+["n14427612301","w",39.19037,-76.84672,{"operator":"Howard County LIbrary System","fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","indoor":"yes","amenity":"drinking_water"}],
+["n14433766456","t",39.44858,-76.63369,{"amenity":"toilets"}],
 ["n1460559031","t",39.2306,-76.72948,{"fee":"no","wheelchair":"yes","amenity":"toilets"}],
 ["n1504084902","t",39.24085,-76.86028,{"amenity":"toilets"}],
 ["n1896394595","t",39.36483,-76.9699,{"amenity":"toilets"}],

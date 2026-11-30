@@ -26,7 +26,7 @@
 ["n5025043649","w",42.2591,-72.57521,{"amenity":"drinking_water"}],
 ["n5025145910","t",42.25838,-72.5763,{"access":"yes","amenity":"toilets"}],
 ["n601786919","t",42.12446,-72.78954,{"operator":"Stanley Park","fee":"no","amenity":"toilets"}],
-["n8945115877","t",42.05495,-72.55801,{"wheelchair":"yes","amenity":"toilets"}],
+["n8945115877","t",42.05495,-72.55801,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n8996843614","t",42.3473,-72.69985,{"access":"customers","wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["n8996843615","t",42.34733,-72.69986,{"access":"customers","wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["n8996843616","t",42.34733,-72.69985,{"access":"customers","wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],

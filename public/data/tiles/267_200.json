@@ -145,7 +145,7 @@
 ["n13180439784","w",43.64953,-79.58834,{"fee":"no","access":"yes","bottle":"yes","indoor":"yes","amenity":"drinking_water"}],
 ["n13244680387","w",43.7393,-79.55879,{"operator":"City of Toronto","fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","amenity":"drinking_water"}],
 ["n13300320748","t",43.77361,-79.50606,{"amenity":"toilets"}],
-["n13300354301","t",43.77416,-79.50748,{"amenity":"toilets"}],
+["n13300354301","t",43.77416,-79.50748,{"changing_table":"no","amenity":"toilets"}],
 ["n13453755895","w",43.73155,-79.61576,{"operator":"City of Toronto","description":"Drinking fountain located on outside wall of public washroom.","fee":"no","access":"yes","drinking_water":"yes","bottle":"yes","seasonal":"yes","amenity":"drinking_water"}],
 ["n13517877471","t",43.5913,-79.54621,{"wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n13726558541","t",43.69062,-79.61512,{"indoor":"yes","amenity":"toilets"}],

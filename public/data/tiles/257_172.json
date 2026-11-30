@@ -29,6 +29,7 @@
 ["w1442130294","t",38.97276,-93.99048,{"amenity":"toilets"}],
 ["w1578266358","t",38.9395,-93.58296,{"amenity":"toilets"}],
 ["w1578266361","t",38.93928,-93.58711,{"amenity":"toilets"}],
+["w1586683394","t",38.84515,-93.77989,{"wheelchair":"yes","amenity":"toilets"}],
 ["w554991857","t",38.99249,-93.58667,{"name":"Concordia, Missouri Rest Area Eastbound","operator":"Infrastructure Corporation of America","fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w554991858","t",38.99472,-93.58679,{"name":"Concordia, Missouri Rest Area Westbound","operator":"Infrastructure Corporation of America","fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w798488334","t",38.74554,-93.7546,{"amenity":"toilets"}]

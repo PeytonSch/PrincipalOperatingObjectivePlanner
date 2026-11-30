@@ -7,5 +7,6 @@
 ["n12717198629","t",41.65423,-123.86377,{"operator":"Smith River National Recreation Area","access":"yes","unisex":"yes","toilets:disposal":"vault","amenity":"toilets"}],
 ["n2574781275","t",41.96855,-123.74757,{"fee":"no","access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["w1290104801","t",41.96857,-123.74758,{"fee":"no","access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w1290573972","t",41.98242,-123.96057,{"amenity":"toilets"}]
+["w1290573972","t",41.98242,-123.96057,{"amenity":"toilets"}],
+["w1584764837","t",41.74166,-123.98063,{"toilets:disposal":"pitlatrine","amenity":"toilets"}]
 ]}

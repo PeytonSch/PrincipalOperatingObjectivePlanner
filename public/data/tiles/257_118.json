@@ -30,6 +30,7 @@
 ["n9573609851","t",38.79475,-120.98169,{"name":"Restroom","amenity":"toilets"}],
 ["w1279801957","t",38.6861,-120.99688,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1280900870","t",38.7297,-120.79997,{"access":"yes","amenity":"toilets"}],
+["w1284649196","t",38.74956,-120.68031,{"amenity":"toilets"}],
 ["w1378390883","t",38.95381,-120.90199,{"amenity":"toilets"}],
 ["w1447199799","t",38.73989,-120.71136,{"amenity":"toilets"}],
 ["w1450102032","t",38.703,-120.82292,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],

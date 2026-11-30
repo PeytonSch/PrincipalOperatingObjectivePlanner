@@ -137,7 +137,7 @@
 ["n6419880274","t",43.34047,-79.80981,{"operator":"GO Transit","opening_hours":"Mo-Fr 05:00-24:00; Sa-Su,PH 06:15-21:30","amenity":"toilets"}],
 ["n6565132171","t",43.32412,-79.79413,{"access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n6572730196","t",43.46115,-79.68618,{"amenity":"toilets"}],
-["n6629362803","t",43.34805,-79.79316,{"amenity":"toilets"}],
+["n6629362803","t",43.34805,-79.79316,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n6629399723","t",43.34872,-79.79543,{"amenity":"toilets"}],
 ["n6632429812","t",43.32584,-79.8199,{"amenity":"toilets"}],
 ["n6632464378","t",43.32539,-79.8206,{"amenity":"toilets"}],

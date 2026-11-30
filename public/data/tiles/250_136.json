@@ -48,7 +48,7 @@
 ["w576967879","t",35.16012,-111.73227,{"amenity":"toilets"}],
 ["w582087020","t",35.18978,-111.67714,{"name":"First Class Sanitation","opening_hours":"Mo-Fr 08:00-17:00","amenity":"toilets"}],
 ["w589554278","t",35.21728,-111.60326,{"amenity":"toilets"}],
-["w625117230","t",35.20999,-111.58959,{"name":"restroom","unisex":"yes","amenity":"toilets"}],
+["w625117230","t",35.20999,-111.58959,{"unisex":"yes","amenity":"toilets"}],
 ["w640102782","t",35.40231,-111.75685,{"access":"yes","unisex":"yes","amenity":"toilets"}],
 ["w738636337","t",35.17208,-111.50874,{"toilets:disposal":"flush","amenity":"toilets"}]
 ]}

@@ -175,7 +175,7 @@
 ["w310132860","t",35.10763,-120.62304,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w310616246","t",35.21974,-120.59177,{"operator":"Wolff Vineyards","amenity":"toilets"}],
 ["w310618477","t",35.14112,-120.64169,{"access":"yes","amenity":"toilets"}],
-["w310673598","t",35.13584,-120.64073,{"amenity":"toilets"}],
+["w310673598","t",35.13584,-120.64073,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["w312666614","t",35.09131,-120.61654,{"amenity":"toilets"}],
 ["w312666616","t",35.09217,-120.61726,{"amenity":"toilets"}],
 ["w312682735","t",35.09676,-120.60641,{"amenity":"toilets"}],

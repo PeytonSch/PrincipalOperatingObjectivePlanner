@@ -689,6 +689,8 @@
 ["n14357383301","t",40.79846,-73.95257,{"amenity":"toilets"}],
 ["n14361056000","t",40.7278,-73.99142,{"description":"locked public toilet, unlockable by SMS, QR code, Throne app, or Throne proxicard","fee":"no","access":"permit","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n14361092601","t",40.64072,-73.97908,{"description":"locked public toilet, unlockable by SMS, QR code, Throne app, or Throne proxicard","fee":"no","access":"permit","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
+["n14431518513","t",40.97703,-73.94545,{"amenity":"toilets"}],
+["n14431518593","w",40.97701,-73.9454,{"bottle":"yes","amenity":"drinking_water"}],
 ["n1452912301","t",40.88519,-73.89064,{"access":"yes","amenity":"toilets"}],
 ["n1504407631","w",40.7736,-73.945,{"name":"Carl Schurz Park","description":"http://www.nycgovparks.org/facilities/waterfountains","amenity":"drinking_water"}],
 ["n1504407639","w",40.77461,-73.97235,{"description":"Open in winter too. East of the large non-drinking water fountain.","fee":"no","access":"yes","wheelchair":"yes","drinking_water":"yes","amenity":"drinking_water","man_made":"water_tap"}],

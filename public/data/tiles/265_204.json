@@ -1,6 +1,6 @@
 {"p":[
 ["n10107290060","t",42.6931,-77.9551,{"unisex":"yes","amenity":"toilets"}],
-["n12059089007","w",42.98507,-77.59773,{"opening_hours":"24/7","fee":"no","seasonal":"spring;summer;autumn","amenity":"drinking_water"}],
+["n12059089007","w",42.98507,-77.59773,{"opening_hours":"24/7","fee":"no","seasonal":"spring;summer;autumn","indoor":"no","amenity":"drinking_water"}],
 ["n13267513215","t",42.72721,-77.83176,{"wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n13269276284","t",42.7277,-77.82918,{"wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n13281370350","t",42.83482,-77.70368,{"wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],

@@ -53,7 +53,7 @@
 ["w142431937","t",42.99713,-81.235,{"amenity":"toilets"}],
 ["w1459444793","t",42.93084,-81.22496,{"indoor":"room","amenity":"toilets"}],
 ["w1459586623","t",42.93224,-81.22539,{"indoor":"room","amenity":"toilets"}],
-["w1459615361","t",42.93158,-81.22392,{"indoor":"room","amenity":"toilets"}],
+["w1459615361","t",42.93158,-81.22392,{"access":"customers","indoor":"room","amenity":"toilets"}],
 ["w1459648804","t",42.99011,-81.27489,{"indoor":"room","amenity":"toilets"}],
 ["w1557655404","t",42.9762,-81.32637,{"amenity":"toilets"}],
 ["w174867069","t",42.98142,-81.25553,{"name":"Forks Pavilion","amenity":"toilets"}],

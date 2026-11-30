@@ -95,6 +95,8 @@
 ["n14217597382","w",39.02649,-84.148,{"access":"yes","amenity":"drinking_water"}],
 ["n14371613101","w",39.14467,-84.38061,{"amenity":"drinking_water"}],
 ["n14379080794","w",39.28518,-84.38652,{"operator":"Great Parks of Hamilton County","amenity":"drinking_water"}],
+["n14431844838","w",39.09629,-84.39208,{"bottle":"yes","amenity":"drinking_water"}],
+["n14432340348","w",39.08503,-84.41896,{"amenity":"drinking_water"}],
 ["n1490085972","t",39.04849,-84.39718,{"amenity":"toilets"}],
 ["n1595624103","w",39.11634,-84.48859,{"amenity":"drinking_water"}],
 ["n1596854734","w",39.12101,-84.40532,{"amenity":"drinking_water"}],
