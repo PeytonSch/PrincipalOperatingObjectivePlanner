@@ -9,6 +9,7 @@
 ["n1224082356","t",41.47869,-82.68256,{"amenity":"toilets"}],
 ["n1224082385","t",41.48001,-82.68495,{"amenity":"toilets"}],
 ["n13372021039","t",41.4252,-82.69938,{"operator":"Perkins Township","access":"yes","amenity":"toilets"}],
+["n14477123731","t",41.42544,-82.69831,{"access":"yes","changing_table":"no","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n274209187","t",41.05637,-82.66595,{"amenity":"toilets"}],
 ["n4142725738","w",41.39692,-82.5951,{"indoor":"yes","amenity":"drinking_water"}],
 ["n4142755398","w",41.39676,-82.59495,{"indoor":"yes","amenity":"drinking_water"}],

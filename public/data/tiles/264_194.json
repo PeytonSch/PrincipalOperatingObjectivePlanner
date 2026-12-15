@@ -33,6 +33,8 @@
 ["w107230550","t",42.33692,-82.98648,{"wheelchair":"yes","amenity":"toilets"}],
 ["w1177330102","t",42.03295,-82.6043,{"amenity":"toilets"}],
 ["w1530856439","t",42.02673,-82.74273,{"access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w1593026666","t",42.02253,-82.57697,{"amenity":"toilets"}],
+["w1593026673","t",42.01976,-82.57358,{"amenity":"toilets"}],
 ["w191601261","t",42.29666,-82.70976,{"amenity":"toilets"}],
 ["w368854143","t",42.344,-82.97719,{"name":"Oakway Refectory","amenity":"toilets"}],
 ["w368854144","t",42.33959,-82.96972,{"name":"Woodside Comfort Station","amenity":"toilets"}],

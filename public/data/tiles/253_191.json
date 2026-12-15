@@ -10,7 +10,7 @@
 ["n13059084582","w",36.61562,-84.10552,{"amenity":"drinking_water"}],
 ["n13787710842","t",36.9726,-84.10238,{"wheelchair":"yes","amenity":"toilets"}],
 ["n13873916003","t",36.97184,-84.10243,{"wheelchair":"yes","amenity":"toilets"}],
-["n13885498567","t",36.83838,-84.34375,{"wheelchair":"yes","amenity":"toilets"}],
+["n13885498567","t",36.83844,-84.34364,{"wheelchair":"yes","amenity":"toilets"}],
 ["n4728680504","t",36.50386,-84.49992,{"amenity":"toilets"}],
 ["n4866096826","t",36.58843,-84.10621,{"fee":"no","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n7799632543","t",36.61613,-84.10551,{"fee":"no","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
@@ -21,5 +21,6 @@
 ["w1421546885","t",36.95339,-84.2072,{"amenity":"toilets"}],
 ["w1575964225","t",36.77168,-84.46524,{"amenity":"toilets"}],
 ["w1575964227","t",36.77352,-84.46881,{"amenity":"toilets"}],
+["w1587972996","t",36.83844,-84.34364,{"amenity":"toilets"}],
 ["w547139786","t",36.58929,-84.13972,{"amenity":"toilets"}]
 ]}

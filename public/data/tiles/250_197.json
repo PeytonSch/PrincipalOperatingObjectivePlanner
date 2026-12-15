@@ -15,7 +15,7 @@
 ["n5576963750","t",35.00687,-81.00404,{"fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n9367339677","t",35.10027,-81.10366,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1254632272","t",35.36842,-81.09383,{"amenity":"toilets"}],
-["w1342528067","t",35.18306,-81.40765,{"toilets:disposal":"flush","amenity":"toilets"}],
+["w1342528067","t",35.18306,-81.40765,{"opening_hours":"Mo-Su 01:00-01:00","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w304527105","t",35.14843,-81.34875,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w304527106","t",35.15073,-81.34905,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w304527107","t",35.15194,-81.34912,{"toilets:disposal":"flush","amenity":"toilets"}],

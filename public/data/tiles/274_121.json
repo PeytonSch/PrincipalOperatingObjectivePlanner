@@ -9,7 +9,7 @@
 ["n2351683289","w",47.38948,-119.48671,{"description":"Soap Lake watering hole fountain and faucet","amenity":"drinking_water"}],
 ["n2658094817","t",47.39085,-119.48473,{"amenity":"toilets"}],
 ["n2658094989","t",47.38997,-119.49278,{"amenity":"toilets"}],
-["n7181880115","t",47.24753,-119.44804,{"operator":"Washington Department of Fish and Wildlife","amenity":"toilets"}],
+["n7181880115","t",47.24753,-119.44804,{"operator":"Washington Department of Fish and Wildlife","access":"yes","amenity":"toilets"}],
 ["n7183377742","t",47.07944,-119.33319,{"operator":"Washington Department of Fish and Wildlife","amenity":"toilets"}],
 ["n7183377748","t",47.08341,-119.33333,{"operator":"Washington Department of Fish and Wildlife","amenity":"toilets"}],
 ["n7183381507","t",47.06151,-119.40997,{"operator":"Washington Department of Fish and Wildlife","amenity":"toilets"}],

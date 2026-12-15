@@ -25,6 +25,7 @@
 ["w1226715425","t",36.31714,-85.78493,{"amenity":"toilets"}],
 ["w1236157868","t",36.25408,-85.55668,{"amenity":"toilets"}],
 ["w1476007080","t",36.28773,-85.94267,{"amenity":"toilets"}],
+["w1594466472","t",36.15017,-85.57899,{"access":"yes","amenity":"toilets"}],
 ["w476744478","t",36.25343,-85.56605,{"fee":"no","access":"yes","changing_table":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w518701940","t",36.16119,-85.53984,{"amenity":"toilets"}],
 ["w558933383","t",36.16551,-85.52086,{"amenity":"toilets"}],

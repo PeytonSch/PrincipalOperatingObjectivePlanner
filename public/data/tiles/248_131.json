@@ -5,6 +5,7 @@
 ["n12542199541","t",34.46249,-114.34082,{"amenity":"toilets"}],
 ["n12542199546","w",34.46388,-114.34227,{"amenity":"drinking_water"}],
 ["n12542199547","w",34.46414,-114.34282,{"amenity":"drinking_water"}],
+["n14434873829","t",34.47161,-114.3463,{"amenity":"toilets"}],
 ["n4890088352","t",34.29279,-114.108,{"operator":"USFWS","fee":"no","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n5678732319","t",34.4702,-114.34752,{"fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n5678733361","t",34.46541,-114.34803,{"fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
@@ -16,6 +17,6 @@
 ["w1354534064","t",34.48283,-114.35582,{"amenity":"toilets"}],
 ["w1355016639","t",34.4435,-114.26519,{"access":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w462569645","t",34.46753,-114.34813,{"fee":"no","access":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w754029955","t",34.21078,-114.21546,{"access":"yes","amenity":"toilets"}],
+["w754029955","t",34.21078,-114.21546,{"fee":"no","access":"yes","wheelchair":"yes","changing_table":"no","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w754040248","t",34.2599,-114.14915,{"access":"yes","amenity":"toilets"}]
 ]}

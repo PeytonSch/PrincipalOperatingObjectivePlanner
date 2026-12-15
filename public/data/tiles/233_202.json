@@ -2,7 +2,7 @@
 ["n10274065610","t",26.53539,-78.69478,{"amenity":"toilets"}],
 ["n11010868939","t",26.54776,-78.70254,{"fee":"no","access":"permissive","amenity":"toilets"}],
 ["n11010868949","t",26.54786,-78.70304,{"access":"customers","wheelchair":"limited","amenity":"toilets"}],
-["n11010868952","t",26.54776,-78.70257,{"access":"customers","amenity":"toilets"}],
+["n11010868952","t",26.54776,-78.70261,{"access":"customers","amenity":"toilets"}],
 ["n11016262428","t",26.54795,-78.70345,{"amenity":"toilets"}],
 ["n11040332299","t",26.53583,-78.69468,{"unisex":"no","amenity":"toilets"}],
 ["n11040353910","t",26.53584,-78.69465,{"unisex":"no","amenity":"toilets"}],

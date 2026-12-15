@@ -9,7 +9,7 @@
 ["n2351681678","w",35.37238,-94.39712,{"description":"creekmore park","amenity":"drinking_water"}],
 ["n9721096349","t",35.34074,-94.29345,{"amenity":"toilets"}],
 ["w1071794421","t",35.3668,-94.35001,{"amenity":"toilets"}],
-["w1123934273","t",35.02741,-94.1208,{"amenity":"toilets"}],
+["w1123934273","t",35.02741,-94.1208,{"wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1205169783","t",35.31414,-94.31431,{"amenity":"toilets"}],
 ["w1456549104","t",35.49725,-94.21714,{"description":"Closed during the \"winter\".","toilets:disposal":"flush","amenity":"toilets"}],
 ["w624775039","t",35.29971,-94.02894,{"amenity":"toilets"}],

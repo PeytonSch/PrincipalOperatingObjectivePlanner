@@ -93,7 +93,7 @@
 ["w504678584","t",47.15257,-121.682,{"amenity":"toilets"}],
 ["w509704551","t",47.03777,-121.56111,{"name":"Women's Restrooms","amenity":"toilets"}],
 ["w509704556","t",47.03804,-121.56153,{"name":"Men's Restrooms","amenity":"toilets"}],
-["w511592797","t",47.48686,-121.71016,{"operator":"Washington State Department of Natural Resources","amenity":"toilets"}],
+["w511592797","t",47.48686,-121.71016,{"operator":"Washington State Department of Natural Resources","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w608118760","t",47.49718,-121.77399,{"operator":"City of North Bend","fee":"no","access":"yes","amenity":"toilets"}],
 ["w608118762","t",47.4972,-121.77394,{"operator":"City of North Bend","fee":"no","access":"yes","amenity":"toilets"}],
 ["w608396203","t",47.49055,-121.78374,{"amenity":"toilets"}],

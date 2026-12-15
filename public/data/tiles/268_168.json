@@ -4,8 +4,9 @@
 ["n14065092001","w",44.4355,-95.76938,{"name":"Cold Stone Creek","amenity":"water_point"}],
 ["n14135612919","t",44.27302,-95.7412,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14158564101","w",44.4343,-95.76871,{"operator":"Harbor Freight","amenity":"drinking_water"}],
-["n14339450101","t",44.42977,-95.76959,{"amenity":"toilets"}],
-["n14339450201","w",44.42977,-95.76953,{"operator":"Aldi","amenity":"drinking_water"}],
+["n14339450101","t",44.42977,-95.76959,{"access":"customers","toilets:disposal":"flush","amenity":"toilets"}],
+["n14339450201","w",44.42977,-95.76953,{"operator":"Aldi","fee":"no","seasonal":"no","indoor":"yes","amenity":"drinking_water"}],
+["n14462124047","t",44.34702,-95.92473,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n3558900608","t",44.10885,-95.69838,{"name":"restroom","wheelchair":"yes","amenity":"toilets"}],
 ["n7700624092","t",44.4485,-95.7847,{"amenity":"toilets"}],
 ["n7700624094","t",44.2466,-95.60399,{"access":"customers","wheelchair":"yes","changing_table":"no","amenity":"toilets"}],
@@ -18,6 +19,7 @@
 ["w1471830595","t",44.4465,-95.7884,{"access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1553635890","t",44.26087,-95.74555,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1553648853","t",44.26181,-95.75182,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w1590860273","t",44.3462,-95.92287,{"amenity":"toilets"}],
 ["w523577305","t",44.23509,-95.61066,{"amenity":"toilets"}],
 ["w523913295","t",44.23422,-95.61612,{"amenity":"toilets"}]
 ]}

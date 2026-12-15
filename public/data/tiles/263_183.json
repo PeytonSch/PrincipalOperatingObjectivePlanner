@@ -270,7 +270,7 @@
 ["w826356943","t",41.85236,-88.02209,{"amenity":"toilets"}],
 ["w842010020","t",41.63842,-88.47976,{"operator":"Kendall County Forest Preserve District","access":"yes","amenity":"toilets"}],
 ["w870552582","t",41.74664,-88.10578,{"access":"yes","changing_table":"no","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w917242370","t",41.70748,-88.20219,{"toilets:disposal":"flush","amenity":"toilets"}],
+["w917242370","t",41.70748,-88.20219,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w935145833","t",41.76151,-88.15693,{"fee":"no","access":"yes","wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["w937928564","t",41.94923,-88.3494,{"access":"yes","wheelchair":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w942976569","t",41.9704,-88.30118,{"operator":"Forest Preserve District of Kane County","fee":"no","access":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],

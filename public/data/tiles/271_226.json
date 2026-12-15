@@ -24,6 +24,7 @@
 ["n14353160003","t",45.98942,-66.62868,{"access":"permissive","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14353160004","t",45.98922,-66.62631,{"access":"permissive","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14354797560","w",45.96223,-66.62625,{"amenity":"drinking_water"}],
+["n14458046162","w",45.96303,-66.6594,{"fee":"no","access":"yes","bottle":"yes","seasonal":"yes","amenity":"drinking_water","man_made":"drinking_fountain"}],
 ["n3678787943","w",45.96196,-66.62617,{"bottle":"yes","amenity":"drinking_water"}],
 ["n3678794867","w",45.9497,-66.63932,{"bottle":"yes","amenity":"drinking_water"}],
 ["n4181784613","w",45.96265,-66.65652,{"amenity":"drinking_water"}],

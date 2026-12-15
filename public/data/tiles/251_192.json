@@ -35,6 +35,8 @@
 ["n13787949746","w",35.91991,-83.90134,{"operator":"City of Knoxville Parks and Recreation","fee":"no","access":"yes","amenity":"drinking_water"}],
 ["n14317014234","w",35.79606,-83.53172,{"amenity":"drinking_water"}],
 ["n14321602080","w",35.70951,-83.50556,{"indoor":"no","amenity":"drinking_water"}],
+["n14459265198","t",35.80596,-83.99039,{"amenity":"toilets"}],
+["n14465932941","t",35.95434,-83.9456,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["n2351681690","w",35.58495,-83.84217,{"amenity":"drinking_water"}],
 ["n2351681692","w",35.68554,-83.53661,{"amenity":"drinking_water"}],
 ["n3008088566","t",35.95647,-83.86698,{"access":"yes","amenity":"toilets"}],

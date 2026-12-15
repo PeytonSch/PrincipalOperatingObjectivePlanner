@@ -106,7 +106,7 @@
 ["w213206142","t",38.8574,-104.91498,{"access":"yes","wheelchair":"yes","unisex":"yes","amenity":"toilets"}],
 ["w219826709","t",38.87332,-104.8718,{"name":"Carriage House","amenity":"toilets"}],
 ["w223167936","t",38.78922,-104.86556,{"opening_hours":"Nov 01-Apr 30 Mo-Su 05:00-21:00; May 01-Oct 31 Mo-Su 05:00-22:00","fee":"no","access":"yes","wheelchair":"yes","drinking_water":"yes","amenity":"toilets"}],
-["w225187322","t",38.83054,-104.83173,{"amenity":"toilets"}],
+["w225187322","t",38.83054,-104.83173,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["w237324336","t",38.88017,-104.76758,{"amenity":"toilets"}],
 ["w237324337","t",38.86876,-104.76038,{"amenity":"toilets"}],
 ["w243737367","t",38.93295,-104.81791,{"opening_hours":"24/7","fee":"no","access":"yes","amenity":"toilets"}],

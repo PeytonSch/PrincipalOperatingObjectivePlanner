@@ -23,5 +23,5 @@
 ["w382575731","t",47.04121,-116.87283,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w644383407","t",47.33988,-116.88929,{"access":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w702871181","t",47.41719,-116.74662,{"name":"Sqwe'mu'lmkhw - A Familar Place","amenity":"toilets"}],
-["w702871392","t",47.39913,-116.74296,{"name":"Hndarep - Canoe Landing","amenity":"toilets"}]
+["w702871392","t",47.39913,-116.74296,{"name":"Mile 10 - Hndarep - Canoe Landing","access":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}]
 ]}

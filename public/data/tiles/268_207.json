@@ -58,7 +58,7 @@
 ["n7952027481","t",44.29628,-76.19391,{"amenity":"toilets"}],
 ["n7952027484","t",44.31224,-76.17342,{"amenity":"toilets"}],
 ["n7952056901","t",44.31202,-76.1744,{"amenity":"toilets"}],
-["n8828234317","t",44.23313,-76.49898,{"opening_hours":"May Mo[-2]-Oct Mo[2] Mo-Su,PH 08:00-sunset","unisex":"yes","amenity":"toilets"}],
+["n8828234317","t",44.23313,-76.49898,{"opening_hours":"May Mo[-2]-Oct Mo[2] Mo-Su,PH 08:00-sunset","access":"yes","unisex":"yes","amenity":"toilets"}],
 ["n9870868346","t",44.25167,-76.48907,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n9875515179","t",44.34021,-76.14089,{"amenity":"toilets"}],
 ["n9875515180","w",44.34018,-76.14087,{"amenity":"drinking_water"}],

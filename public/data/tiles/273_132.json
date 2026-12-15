@@ -52,7 +52,7 @@
 ["n6326629696","t",46.87262,-113.99229,{"operator":"Missoula County","fee":"no","access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["r18001180","t",46.88086,-113.92696,{"operator":"Canyon River Golf Club","fee":"no","access":"customers","wheelchair":"yes","unisex":"yes","amenity":"toilets"}],
 ["r18001595","t",46.8756,-113.92612,{"operator":"Canyon River Golf Club","fee":"no","access":"customers","wheelchair":"yes","unisex":"yes","amenity":"toilets"}],
-["w1149789620","t",46.8682,-113.99051,{"unisex":"yes","amenity":"toilets"}],
+["w1149789620","t",46.8682,-113.99051,{"access":"yes","wheelchair":"no","unisex":"yes","amenity":"toilets"}],
 ["w1187938192","t",46.87204,-113.88821,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1300631222","t",46.87542,-113.86129,{"operator":"Kettlehouse Amphitheater","fee":"no","access":"customers","wheelchair":"limited","unisex":"yes","toilets:disposal":"bucket","amenity":"toilets"}],
 ["w1300634908","t",46.87534,-113.8612,{"operator":"Kettlehouse Amphitheater","fee":"no","access":"customers","wheelchair":"limited","unisex":"yes","toilets:disposal":"bucket","amenity":"toilets"}],

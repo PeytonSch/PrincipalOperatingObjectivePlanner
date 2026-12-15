@@ -11,10 +11,10 @@
 ["w1137846235","t",39.0961,-93.54669,{"amenity":"toilets"}],
 ["w1156597581","t",39.06361,-93.67182,{"unisex":"yes","amenity":"toilets"}],
 ["w1156597589","t",39.07225,-93.6733,{"unisex":"yes","amenity":"toilets"}],
-["w1367091138","t",39.31081,-93.99675,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
-["w1367091140","t",39.31034,-93.99285,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["w1367091140","t",39.31033,-93.99285,{"wheelchair":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1368495958","t",39.09792,-93.72409,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1392252196","t",39.214,-93.5102,{"amenity":"toilets"}],
 ["w1392252197","t",39.21335,-93.51704,{"amenity":"toilets"}],
-["w637993211","t",39.1955,-93.88373,{"operator":"City of Lexington, MO","fee":"no","access":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}]
+["w1594203054","t",39.31062,-93.99699,{"wheelchair":"no","toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["w637993211","t",39.19545,-93.88371,{"operator":"City of Lexington, MO","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}]
 ]}

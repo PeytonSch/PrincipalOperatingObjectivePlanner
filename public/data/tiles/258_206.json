@@ -109,7 +109,7 @@
 ["n4359381853","t",39.28549,-76.85326,{"amenity":"toilets"}],
 ["n4412621367","t",39.00063,-76.58486,{"description":"porta potty","access":"customers","amenity":"toilets"}],
 ["n4518250360","t",39.187,-76.87244,{"wheelchair":"yes","amenity":"toilets"}],
-["n4729226438","t",39.32184,-76.62257,{"fee":"no","wheelchair":"yes","amenity":"toilets"}],
+["n4729226438","t",39.32184,-76.62257,{"fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n4962960244","w",39.43679,-76.64716,{"amenity":"drinking_water"}],
 ["n5396581627","t",39.10733,-76.84557,{"amenity":"toilets"}],
 ["n5515824376","w",39.28538,-76.60549,{"amenity":"drinking_water"}],

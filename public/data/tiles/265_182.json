@@ -26,6 +26,7 @@
 ["n14210671116","t",42.63097,-88.62209,{"amenity":"toilets"}],
 ["n14267018136","t",42.53816,-88.59515,{"access":"yes","wheelchair":"no","unisex":"yes","amenity":"toilets"}],
 ["n14313584262","t",42.57764,-88.54041,{"fee":"no","access":"yes","wheelchair":"limited","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14454552777","t",42.67531,-88.53512,{"amenity":"toilets"}],
 ["n1769523515","w",42.86782,-88.57426,{"amenity":"drinking_water"}],
 ["n1769524077","w",42.86776,-88.57609,{"amenity":"drinking_water"}],
 ["n2012529723","w",42.78441,-88.71495,{"name":"Whitewater Flowing Well","drinking_water":"yes","amenity":"drinking_water"}],
@@ -67,6 +68,8 @@
 ["w1423342754","t",42.63434,-88.65087,{"amenity":"toilets"}],
 ["w1565175253","t",42.60954,-88.82554,{"access":"yes","amenity":"toilets"}],
 ["w1576192349","t",42.63203,-88.67147,{"fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w1590017226","t",42.6734,-88.53448,{"amenity":"toilets"}],
+["w1590017228","t",42.67453,-88.53669,{"amenity":"toilets"}],
 ["w357284945","t",42.81201,-88.5096,{"amenity":"toilets"}],
 ["w366100351","t",42.94586,-88.89274,{"amenity":"toilets"}],
 ["w744211485","t",42.84659,-88.74939,{"amenity":"toilets"}]

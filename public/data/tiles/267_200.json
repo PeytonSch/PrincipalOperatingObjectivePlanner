@@ -195,6 +195,7 @@
 ["n14365150549","t",43.77132,-79.5046,{"amenity":"toilets"}],
 ["n14365152962","t",43.77132,-79.50455,{"changing_table":"no","amenity":"toilets"}],
 ["n14404332867","t",43.66341,-79.59098,{"opening_hours":"Mo-Su 06:00-22:00","wheelchair":"designated","amenity":"toilets"}],
+["n14468409178","w",43.87432,-79.85855,{"amenity":"drinking_water"}],
 ["n1505342737","w",43.5878,-79.64708,{"amenity":"drinking_water"}],
 ["n1527041934","t",43.59352,-79.64596,{"operator":"MiWay","access":"yes","wheelchair":"limited","amenity":"toilets"}],
 ["n1577704811","t",43.58542,-79.75451,{"amenity":"toilets"}],

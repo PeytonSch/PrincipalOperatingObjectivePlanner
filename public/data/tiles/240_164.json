@@ -122,6 +122,7 @@
 ["n14256347421","t",30.23185,-97.75926,{"access":"customers","unisex":"yes","amenity":"toilets"}],
 ["n14256355983","t",30.2305,-97.75762,{"access":"yes","wheelchair":"yes","unisex":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14313515052","t",30.28419,-97.7389,{"access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14481879383","t",30.29742,-97.78389,{"operator":"Austin Parks and Recreation","fee":"no","access":"yes","drinking_water":"yes","amenity":"toilets"}],
 ["n1671062830","t",30.27253,-97.73927,{"amenity":"toilets"}],
 ["n1671062889","w",30.27257,-97.7394,{"amenity":"drinking_water"}],
 ["n1739466358","t",30.36826,-97.65733,{"amenity":"toilets"}],

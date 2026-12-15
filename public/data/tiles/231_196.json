@@ -12,6 +12,7 @@
 ["n14291020620","w",25.94887,-81.74295,{"amenity":"drinking_water"}],
 ["n14305025771","w",25.9278,-81.71346,{"wheelchair":"yes","bottle":"no","amenity":"drinking_water"}],
 ["n14305055807","w",25.93048,-81.71311,{"wheelchair":"yes","bottle":"no","amenity":"drinking_water"}],
+["n14462340730","t",25.91217,-81.72596,{"amenity":"toilets"}],
 ["n2668988339","t",25.91239,-81.72705,{"amenity":"toilets"}],
 ["n2668988341","t",25.93085,-81.72911,{"name":"Public Beach Access","amenity":"toilets"}],
 ["n4852262340","t",25.93587,-81.73246,{"name":"Residents' Beach Toilets","access":"customers","unisex":"yes","amenity":"toilets"}],

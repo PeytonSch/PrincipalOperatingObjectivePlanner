@@ -110,7 +110,7 @@
 ["w507059550","t",36.11922,-81.83285,{"operator":"N.C. Division of Parks and Recreation","fee":"no","access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","drinking_water":"yes","amenity":"toilets"}],
 ["w606845473","t",36.14143,-81.72779,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w606845474","t",36.13949,-81.72753,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w641308427","t",36.22112,-81.62775,{"operator":"Watauga County","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w641308427","t",36.22113,-81.62777,{"operator":"Watauga County","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w701921634","t",36.33494,-81.69097,{"operator":"North Carolina Division of Parks and Recreation","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"pitlatrine","drinking_water":"no","amenity":"toilets"}],
 ["w935432961","t",36.2903,-81.60469,{"amenity":"toilets"}]
 ]}

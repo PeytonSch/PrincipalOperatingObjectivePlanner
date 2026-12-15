@@ -8,7 +8,7 @@
 ["n13196499508","w",43.02017,-82.42992,{"amenity":"drinking_water"}],
 ["n13196503429","t",43.00737,-82.42401,{"amenity":"toilets"}],
 ["n13293377444","t",43.00614,-82.40109,{"opening_hours":"08:00-18:00","fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["n13659637937","t",43.00472,-82.40572,{"opening_hours":"Seasona","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n13659637937","t",43.00472,-82.40572,{"opening_hours":"\"Seasonal\"","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n13659653647","t",43.00406,-82.40459,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n13659661516","t",43.00256,-82.40708,{"opening_hours":"Mo-Su 08:00-21:00","amenity":"toilets"}],
 ["n3122140989","t",43.08311,-82.46947,{"amenity":"toilets"}],

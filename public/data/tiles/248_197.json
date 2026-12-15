@@ -6,6 +6,7 @@
 ["n14025304479","t",34.00565,-81.04124,{"access":"yes","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n14138250775","t",34.06273,-81.2181,{"access":"yes","amenity":"toilets"}],
 ["n14255432758","w",34.00906,-81.00309,{"amenity":"drinking_water"}],
+["n14456161484","t",34.0097,-81.07499,{"access":"customers","amenity":"toilets"}],
 ["n1518842875","t",34.09497,-81.32922,{"amenity":"toilets"}],
 ["n1518867610","w",34.28739,-81.36242,{"amenity":"drinking_water"}],
 ["n1519657507","t",34.28741,-81.3621,{"amenity":"toilets"}],
@@ -28,8 +29,8 @@
 ["n9833724132","t",34.04786,-81.18804,{"amenity":"toilets"}],
 ["w1348001855","t",34.08564,-81.41204,{"amenity":"toilets"}],
 ["w1348001856","t",34.08199,-81.40371,{"amenity":"toilets"}],
-["w1410866638","t",34.09175,-81.18079,{"toilets:disposal":"flush","amenity":"toilets"}],
-["w1410969867","t",34.09241,-81.17898,{"toilets:disposal":"flush","amenity":"toilets"}],
+["w1410866638","t",34.09175,-81.18079,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["w1410969867","t",34.09241,-81.17898,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w288575307","t",34.03339,-81.0691,{"amenity":"toilets"}],
 ["w509244974","t",34.04788,-81.18802,{"amenity":"toilets"}],
 ["w509513588","t",34.00842,-81.07405,{"access":"customers","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
@@ -43,5 +44,5 @@
 ["w575404929","t",34.09377,-81.13225,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w758832643","t",34.01362,-81.08184,{"name":"Saluda Riverwalk Parks and Rec Building","access":"yes","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["w758832644","t",34.01352,-81.08166,{"name":"Saluda Riverwalk Bathroom","access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w988666096","t",34.15166,-81.22356,{"amenity":"toilets"}]
+["w988666096","t",34.15166,-81.22356,{"access":"yes","amenity":"toilets"}]
 ]}

@@ -5,6 +5,7 @@
 ["n8329180802","w",34.47192,-120.22808,{"amenity":"drinking_water"}],
 ["w1204307497","t",34.45979,-120.02583,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1506514833","t",34.03178,-120.43326,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["w1587960793","t",34.48018,-120.23113,{"amenity":"toilets"}],
 ["w166267576","t",34.48497,-120.22865,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w267291050","t",34.00312,-120.05211,{"name":"Bechers Public Restroom","access":"yes","amenity":"toilets"}],
 ["w667278894","t",34.46557,-120.02493,{"wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],

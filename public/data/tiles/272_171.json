@@ -1,6 +1,8 @@
 {"p":[
 ["n13093074088","t",46.43803,-94.42248,{"wheelchair":"limited","amenity":"toilets"}],
 ["n14158025991","w",46.03677,-94.34459,{"amenity":"drinking_water","man_made":"water_well"}],
+["n14459450940","t",46.37723,-94.45126,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14459450943","t",46.37671,-94.45318,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n2149826488","w",46.36165,-94.2999,{"amenity":"drinking_water"}],
 ["n2904660685","w",46.34016,-94.27695,{"amenity":"drinking_water"}],
 ["n2908277271","t",46.26023,-94.31959,{"wheelchair":"yes","amenity":"toilets"}],

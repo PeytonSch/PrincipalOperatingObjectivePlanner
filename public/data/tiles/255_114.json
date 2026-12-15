@@ -63,7 +63,7 @@
 ["n2423736527","t",37.9493,-122.5976,{"toilets:disposal":"bucket","amenity":"toilets"}],
 ["n2423736528","t",37.95896,-122.60972,{"toilets:disposal":"tank","amenity":"toilets"}],
 ["n2445165002","w",37.89872,-122.50568,{"amenity":"drinking_water"}],
-["n2450085913","w",37.89734,-122.60133,{"name":"Water Fountain","amenity":"drinking_water"}],
+["n2450085913","w",37.89729,-122.60125,{"name":"Water Fountain","amenity":"drinking_water"}],
 ["n2469023143","w",37.88146,-122.51711,{"amenity":"drinking_water"}],
 ["n2567014258","t",37.77964,-122.51155,{"fee":"no","access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n2707506650","w",37.71461,-122.50272,{"amenity":"drinking_water"}],

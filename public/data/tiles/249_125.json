@@ -2,6 +2,7 @@
 ["n12871555301","w",34.85398,-117.08132,{"description":"I asked inside and it is OK to park at the parking lot and bring a water bottle/container and fill it up. I filled a 23L container.","fee":"no","access":"yes","amenity":"drinking_water"}],
 ["n14208099724","w",34.53144,-117.27819,{"fee":"no","bottle":"yes","seasonal":"no","amenity":"drinking_water"}],
 ["n14208099730","w",34.53313,-117.27846,{"fee":"no","bottle":"yes","seasonal":"no","amenity":"drinking_water"}],
+["n14478929307","t",34.53283,-117.27911,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["n1749058931","t",34.73853,-117.1344,{"amenity":"toilets"}],
 ["n6800878376","t",34.62199,-117.16885,{"amenity":"toilets"}],
 ["n7137806089","t",34.84544,-117.08415,{"amenity":"toilets"}],

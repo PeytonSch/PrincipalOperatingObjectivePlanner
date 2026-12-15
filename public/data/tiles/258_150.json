@@ -103,7 +103,7 @@
 ["w666479305","t",39.36884,-104.88025,{"amenity":"toilets"}],
 ["w667937462","t",39.37132,-104.85946,{"unisex":"yes","amenity":"toilets"}],
 ["w66805573","t",39.01887,-104.84995,{"name":"Restrooms","access":"yes","wheelchair":"yes","changing_table":"no","toilets:disposal":"flush","seasonal":"yes","amenity":"toilets"}],
-["w706439551","t",39.37506,-104.85827,{"amenity":"toilets"}],
+["w706439551","t",39.37506,-104.85827,{"fee":"no","access":"yes","changing_table":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["w708821363","t",39.46534,-104.73762,{"amenity":"toilets"}],
 ["w709236833","t",39.47054,-104.73746,{"amenity":"toilets"}],
 ["w754307720","t",39.45237,-104.74558,{"amenity":"toilets"}],

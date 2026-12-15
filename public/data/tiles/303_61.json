@@ -11,7 +11,7 @@
 ["w1146959170","t",61.58139,-149.46039,{"unisex":"yes","amenity":"toilets"}],
 ["w228024309","t",61.58409,-149.46274,{"name":"Restrooms","toilets:disposal":"flush","amenity":"toilets"}],
 ["w633755324","t",61.58062,-149.42755,{"amenity":"toilets"}],
-["w633782216","t",61.58282,-149.44631,{"amenity":"toilets"}],
+["w633782216","t",61.58282,-149.44631,{"access":"yes","amenity":"toilets"}],
 ["w635084820","t",61.58412,-149.45284,{"amenity":"toilets"}],
 ["w906454237","t",61.59685,-149.08394,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w926894246","t",61.79128,-149.28232,{"amenity":"toilets"}],

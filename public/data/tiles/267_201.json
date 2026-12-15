@@ -509,6 +509,7 @@
 ["n14313714497","w",43.64361,-79.43299,{"bottle":"yes","amenity":"drinking_water"}],
 ["n14381949501","w",43.76645,-79.31149,{"amenity":"drinking_water"}],
 ["n14407523323","w",43.63176,-79.39496,{"access":"yes","amenity":"drinking_water"}],
+["n14446509532","w",43.79953,-79.37219,{"amenity":"drinking_water"}],
 ["n1456879483","w",43.66187,-79.4193,{"amenity":"drinking_water"}],
 ["n1516010815","w",43.67524,-79.31583,{"amenity":"drinking_water"}],
 ["n1633421960","w",43.66089,-79.39871,{"amenity":"drinking_water"}],
@@ -601,7 +602,7 @@
 ["n3013610156","t",43.73438,-79.35818,{"amenity":"toilets"}],
 ["n3017295787","t",43.90486,-79.33022,{"access":"customers","amenity":"toilets"}],
 ["n3049652628","w",43.71245,-79.39458,{"amenity":"drinking_water"}],
-["n3049752378","w",43.65225,-79.38401,{"fee":"no","access":"yes","wheelchair":"yes","amenity":"drinking_water"}],
+["n3049752378","w",43.65225,-79.38401,{"fee":"no","access":"yes","wheelchair":"yes","indoor":"no","amenity":"drinking_water"}],
 ["n3052904324","w",43.65282,-79.49283,{"amenity":"drinking_water","man_made":"water_tap"}],
 ["n3064274333","w",43.63691,-79.34419,{"amenity":"drinking_water"}],
 ["n3150001940","t",43.68408,-79.41609,{"amenity":"toilets"}],
@@ -1043,6 +1044,6 @@
 ["w956601340","t",43.6413,-79.34166,{"operator":"City of Toronto","description":"Located in the building next to the east sports field.","opening_hours":"May-Oct 09:00-22:00; Nov-Apr off","fee":"no","access":"yes","wheelchair":"yes","changing_table":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w968623907","t",43.65362,-79.40213,{"operator":"City of Toronto","description":"Located at the east end of the playground.","opening_hours":"May-Oct 09:00-22:00","fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w979881230","t",43.70943,-79.3374,{"name":"E.T. Seton Washrooms","operator":"City of Toronto","description":"Located on the pathway between the north parking lot and archery range.","opening_hours":"May-Oct 09:00-22:00; Nov-Apr off","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w988591171","t",43.66035,-79.39308,{"indoor":"room","amenity":"toilets"}],
-["w988591172","t",43.66034,-79.39316,{"indoor":"room","amenity":"toilets"}]
+["w988591171","t",43.66035,-79.39308,{"wheelchair":"designated","toilets:disposal":"flush","indoor":"room","amenity":"toilets"}],
+["w988591172","t",43.66034,-79.39316,{"access":"yes","wheelchair":"designated","toilets:disposal":"flush","indoor":"room","amenity":"toilets"}]
 ]}

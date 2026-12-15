@@ -187,6 +187,7 @@
 ["w1558517706","t",38.06651,-85.69481,{"access":"customers","unisex":"yes","indoor":"room","amenity":"toilets"}],
 ["w1576251774","t",38.06287,-85.70401,{"fee":"no","access":"customers","indoor":"room","amenity":"toilets"}],
 ["w1576251775","t",38.06285,-85.704,{"fee":"no","access":"customers","indoor":"room","amenity":"toilets"}],
+["w1587167066","t",38.32076,-85.82796,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w176222690","t",38.27093,-85.75606,{"name":"Ashland Park","amenity":"toilets"}],
 ["w237256820","t",38.23884,-85.70368,{"amenity":"toilets"}],
 ["w237256822","w",38.24134,-85.69846,{"amenity":"drinking_water"}],
