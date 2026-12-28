@@ -398,7 +398,7 @@
 ["w808572050","t",33.37073,-111.93897,{"amenity":"toilets"}],
 ["w812703255","t",33.35404,-111.7913,{"amenity":"toilets"}],
 ["w815063218","t",33.41041,-111.93329,{"amenity":"toilets"}],
-["w830980782","t",33.43149,-111.87507,{"fee":"no","amenity":"toilets"}],
+["w830980782","t",33.43149,-111.87507,{"fee":"no","wheelchair":"yes","amenity":"toilets"}],
 ["w859139323","t",33.42567,-111.54506,{"indoor":"room","amenity":"toilets"}],
 ["w859139333","t",33.42546,-111.54536,{"indoor":"room","amenity":"toilets"}],
 ["w859139338","t",33.42562,-111.54543,{"indoor":"room","amenity":"toilets"}],

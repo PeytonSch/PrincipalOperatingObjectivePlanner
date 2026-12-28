@@ -37,7 +37,6 @@
 ["n12298240299","t",33.43779,-112.00173,{"fee":"no","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n12308843622","t",33.46094,-112.07682,{"access":"customers","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n12511113352","w",33.49493,-112.22473,{"operator":"Watermill Express","fee":"yes","access":"customers","bottle":"yes","amenity":"drinking_water"}],
-["n12511119243","w",33.49513,-112.2364,{"operator":"Watermill Express","fee":"yes","access":"customers","wheelchair":"yes","bottle":"yes","amenity":"drinking_water"}],
 ["n12758420691","w",33.39833,-112.12724,{"access":"yes","amenity":"drinking_water"}],
 ["n12815513403","w",33.36579,-112.175,{"amenity":"drinking_water"}],
 ["n12877542443","w",33.47766,-112.01454,{"fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","amenity":"drinking_water"}],

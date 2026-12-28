@@ -165,6 +165,7 @@
 ["n13771774306","t",25.68609,-80.31584,{"fee":"no","access":"customers","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14372617146","t",25.95011,-80.34197,{"amenity":"toilets"}],
 ["n14372617147","w",25.95019,-80.34196,{"amenity":"drinking_water"}],
+["n14516515021","t",25.73965,-80.23934,{"description":"Entrance located behind the SW staircase on the ground level","access":"passengers","amenity":"toilets"}],
 ["n1458821857","t",25.73274,-80.16165,{"amenity":"toilets"}],
 ["n2143184854","t",25.76562,-80.13255,{"fee":"no","access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n2227124180","w",25.82706,-80.38572,{"amenity":"drinking_water"}],

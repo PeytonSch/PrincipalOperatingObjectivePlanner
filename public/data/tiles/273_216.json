@@ -9,7 +9,7 @@
 ["n13073412896","w",46.69768,-71.59035,{"fee":"no","access":"yes","amenity":"drinking_water"}],
 ["n13166311828","w",46.84003,-71.62427,{"amenity":"drinking_water"}],
 ["n13268586960","t",46.71715,-71.54169,{"amenity":"toilets"}],
-["n13956092194","t",46.88177,-71.82365,{"wheelchair":"yes","amenity":"toilets"}],
+["n13956092194","t",46.88177,-71.82365,{"fee":"no","access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14052395601","w",46.64856,-71.92888,{"bottle":"yes","amenity":"drinking_water"}],
 ["n14088335208","t",46.61968,-71.73961,{"amenity":"toilets"}],
 ["n14088335209","t",46.61967,-71.73963,{"amenity":"toilets"}],

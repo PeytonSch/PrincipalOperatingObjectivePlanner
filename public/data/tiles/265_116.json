@@ -39,5 +39,6 @@
 ["n6974985886","t",42.58107,-121.93173,{"amenity":"toilets"}],
 ["n9666711560","w",42.55888,-121.88978,{"drinking_water":"yes","man_made":"water_tap"}],
 ["w1558966810","t",42.64266,-121.88159,{"amenity":"toilets"}],
-["w1558966823","t",42.6416,-121.87922,{"amenity":"toilets"}]
+["w1558966823","t",42.6416,-121.87922,{"amenity":"toilets"}],
+["w1594801462","t",42.52942,-121.92833,{"access":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}]
 ]}

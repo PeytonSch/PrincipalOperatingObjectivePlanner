@@ -105,7 +105,7 @@
 ["w225584856","t",42.86366,-85.65826,{"wheelchair":"no","amenity":"toilets"}],
 ["w225621339","t",42.86842,-85.879,{"access":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w225621340","t",42.86826,-85.87954,{"amenity":"toilets"}],
-["w255301371","t",42.98008,-85.58434,{"amenity":"toilets"}],
+["w255301371","t",42.98008,-85.58434,{"wheelchair":"yes","amenity":"toilets"}],
 ["w255734798","t",42.95094,-85.61176,{"amenity":"toilets"}],
 ["w272972503","t",42.68352,-85.81229,{"name":"CC 2","fee":"no","toilets:disposal":"flush","amenity":"toilets"}],
 ["w273034335","t",42.68402,-85.81765,{"name":"CC 1","fee":"no","toilets:disposal":"flush","amenity":"toilets"}],

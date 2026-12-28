@@ -4,6 +4,7 @@
 ["n10699247965","w",44.10812,-94.21212,{"name":"Robinson Park - Public Water Access","amenity":"water_point"}],
 ["n11554845205","t",44.15582,-94.01447,{"access":"yes","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n14201924501","t",44.16243,-94.00711,{"operator":"River Rock Coffee & Tea","opening_hours":"Mo-Sa 07:00-16:00; Su 08:00-16:00","access":"customers","wheelchair":"limited","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14501779987","t",44.26478,-94.03314,{"amenity":"toilets"}],
 ["n2212447774","t",44.15974,-94.08675,{"amenity":"toilets"}],
 ["n2402096732","t",44.17323,-94.01192,{"amenity":"toilets"}],
 ["n4518324577","t",44.32884,-94.48026,{"amenity":"toilets"}],

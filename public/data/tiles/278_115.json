@@ -111,6 +111,7 @@
 ["n14389256496","w",49.21768,-122.36273,{"operator":"BC Hydro","fee":"no","access":"yes","wheelchair":"yes","bottle":"no","indoor":"no","amenity":"drinking_water"}],
 ["n14389861321","t",49.2221,-122.359,{"operator":"BC Hydro","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14389861322","t",49.22216,-122.35884,{"operator":"BC Hydro","access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14501114846","t",49.23128,-122.34323,{"operator":"Lower Mainland Radio Control Crawlers","description":"Portapotty toilet.","fee":"no","wheelchair":"no","changing_table":"no","unisex":"yes","toilets:disposal":"bucket","amenity":"toilets"}],
 ["n2421124099","t",49.09475,-122.49151,{"amenity":"toilets"}],
 ["n2421197742","w",49.09335,-122.48802,{"amenity":"drinking_water"}],
 ["n2421197743","t",49.09335,-122.48816,{"amenity":"toilets"}],

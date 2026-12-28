@@ -446,7 +446,7 @@
 ["w754149992","t",38.27105,-85.74256,{"description":"Public Restrooms","fee":"no","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w771419499","t",38.24453,-85.75794,{"name":"Men's Restroom","indoor":"room","amenity":"toilets"}],
 ["w820234316","t",38.46565,-85.86341,{"unisex":"no","toilets:disposal":"pitlatrine","amenity":"toilets"}],
-["w820234317","t",38.46726,-85.86163,{"unisex":"no","toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["w820234317","t",38.46719,-85.86281,{"unisex":"no","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w823882510","t",38.25679,-85.7406,{"amenity":"toilets"}],
 ["w827614556","t",38.23073,-85.71743,{"wheelchair":"yes","unisex":"yes","amenity":"toilets"}],
 ["w883990501","t",38.28241,-85.82392,{"access":"customers","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],

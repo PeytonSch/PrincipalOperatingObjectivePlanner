@@ -216,7 +216,7 @@
 ["w1393637756","t",35.83925,-78.53659,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["w1435250854","t",35.6962,-78.6995,{"amenity":"toilets"}],
 ["w1435250857","t",35.69459,-78.69773,{"amenity":"toilets"}],
-["w1502679733","t",35.74702,-78.81624,{"amenity":"toilets"}],
+["w1502679733","t",35.74702,-78.81624,{"access":"yes","wheelchair":"limited","amenity":"toilets"}],
 ["w1585220029","t",35.99055,-78.63297,{"amenity":"toilets"}],
 ["w169907633","t",35.82356,-78.76144,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["w182253238","t",35.92423,-78.59973,{"name":"Annie Wilkerson Nature Preserve Park","amenity":"toilets"}],

@@ -70,7 +70,7 @@
 ["n3830245484","w",40.44246,-80.00766,{"amenity":"drinking_water"}],
 ["n3830245485","w",40.44111,-80.00717,{"amenity":"drinking_water"}],
 ["n3899204403","w",40.49698,-80.41744,{"amenity":"drinking_water"}],
-["n4232984277","t",40.47199,-80.04334,{"toilets:disposal":"chemical","amenity":"toilets"}],
+["n4232984277","t",40.47202,-80.04333,{"access":"yes","wheelchair":"no","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n4289950546","t",40.483,-80.01842,{"amenity":"toilets"}],
 ["n4289950549","t",40.4806,-80.01774,{"amenity":"toilets"}],
 ["n4328112223","t",40.49337,-80.05244,{"description":"Inside CVS","amenity":"toilets"}],

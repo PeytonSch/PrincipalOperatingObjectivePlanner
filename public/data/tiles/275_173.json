@@ -1,5 +1,10 @@
 {"p":[
 ["n14038463680","w",47.68564,-93.40603,{"amenity":"drinking_water"}],
+["n14503800529","t",47.80432,-93.22549,{"amenity":"toilets"}],
+["n14503800531","t",47.80619,-93.22311,{"amenity":"toilets"}],
+["n14503841852","t",47.7227,-93.09158,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14503841855","t",47.72136,-93.08891,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14503841856","t",47.72265,-93.08936,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n7255789514","t",47.79349,-93.40197,{"amenity":"toilets"}],
 ["n7255789515","t",47.79229,-93.40823,{"amenity":"toilets"}],
 ["n7255789517","t",47.79307,-93.39812,{"amenity":"toilets"}],

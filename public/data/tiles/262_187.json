@@ -4,5 +4,6 @@
 ["n11037553731","t",41.22907,-86.40054,{"amenity":"toilets"}],
 ["n11627150449","t",41.45475,-86.10202,{"amenity":"toilets"}],
 ["n14022551468","t",41.23059,-86.10569,{"amenity":"toilets"}],
+["n14519633063","t",41.21191,-86.1156,{"access":"yes","wheelchair":"no","changing_table":"no","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["w711405384","t",41.05896,-86.20133,{"amenity":"toilets"}]
 ]}

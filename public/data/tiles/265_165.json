@@ -1,5 +1,7 @@
 {"p":[
 ["n10947822269","w",42.90469,-97.38654,{"amenity":"drinking_water"}],
+["n14527540254","w",42.88899,-97.38747,{"operator":"City of Yankton","fee":"no","access":"yes","seasonal":"yes","indoor":"no","amenity":"drinking_water"}],
+["n14529722860","t",42.86904,-97.3846,{"operator":"National Park Service","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n4858685622","w",42.87515,-97.47997,{"amenity":"water_point"}],
 ["n4858690055","w",42.85448,-97.46432,{"amenity":"water_point"}],
 ["n4858695949","t",42.85755,-97.46363,{"amenity":"toilets"}],

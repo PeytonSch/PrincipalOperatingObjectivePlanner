@@ -1,5 +1,5 @@
 {"p":[
-["n14125283753","t",46.98654,-94.21238,{"amenity":"toilets"}],
+["n14125283753","t",46.98654,-94.21238,{"access":"yes","wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n3643356241","t",46.52145,-94.28927,{"amenity":"toilets"}],
 ["n3643356257","t",46.51934,-94.28776,{"amenity":"toilets"}],
 ["n7179466487","t",46.60182,-94.31251,{"amenity":"toilets"}],

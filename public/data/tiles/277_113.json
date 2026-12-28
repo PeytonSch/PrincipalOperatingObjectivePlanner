@@ -21,8 +21,8 @@
 ["n12162314204","t",48.77879,-123.30676,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n12206467112","w",48.5344,-123.37661,{"access":"yes","amenity":"drinking_water"}],
 ["n12708587848","w",48.60825,-123.15265,{"amenity":"drinking_water"}],
-["n12834569174","t",48.6505,-123.39403,{"access":"yes","wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
-["n12883952301","t",48.65046,-123.39409,{"wheelchair":"yes","amenity":"toilets"}],
+["n12834569174","t",48.6505,-123.39403,{"access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n12883952301","t",48.65046,-123.39409,{"access":"yes","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n13004640626","t",48.83988,-123.3996,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n13012931560","w",48.56454,-123.46721,{"fee":"no","access":"customers","bottle":"no","indoor":"no","amenity":"drinking_water"}],
 ["n13058316547","t",48.67594,-123.20684,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
@@ -32,7 +32,7 @@
 ["n13075061001","w",48.7922,-123.1814,{"amenity":"drinking_water"}],
 ["n13090139593","t",48.74737,-123.22691,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n13094949839","t",48.54238,-123.02871,{"fee":"no","access":"yes","amenity":"toilets"}],
-["n1336095755","t",48.89965,-123.34614,{"wheelchair":"limited","amenity":"toilets"}],
+["n1336095755","t",48.89965,-123.34614,{"access":"yes","wheelchair":"limited","amenity":"toilets"}],
 ["n13636605269","t",48.5447,-123.12154,{"amenity":"toilets"}],
 ["n1368097898","t",48.77412,-123.09794,{"amenity":"toilets"}],
 ["n1370542451","t",48.80956,-123.1874,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
@@ -80,7 +80,7 @@
 ["n2463430328","t",48.61229,-123.09846,{"amenity":"toilets"}],
 ["n2463430348","w",48.53535,-123.01529,{"amenity":"drinking_water"}],
 ["n2463430356","w",48.51481,-123.15002,{"amenity":"drinking_water"}],
-["n2463430368","t",48.54166,-123.15944,{"amenity":"toilets"}],
+["n2463430368","t",48.54166,-123.1594,{"amenity":"toilets"}],
 ["n2463430390","t",48.57025,-123.1684,{"amenity":"toilets"}],
 ["n2463430391","t",48.60572,-123.15094,{"amenity":"toilets"}],
 ["n2463430408","t",48.58653,-123.1473,{"fee":"no","access":"yes","amenity":"toilets"}],
@@ -233,5 +233,5 @@
 ["w594290407","t",48.53615,-123.01446,{"opening_hours":"dawn-dusk","fee":"no","access":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w672597490","t",48.534,-123.45879,{"amenity":"toilets"}],
 ["w697597129","t",48.66679,-123.15235,{"name":"Pandy","wheelchair":"limited","changing_table":"no","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
-["w965107614","t",48.54315,-123.16004,{"access":"customers","toilets:disposal":"flush","amenity":"toilets"}]
+["w965107614","t",48.54315,-123.16005,{"access":"customers","toilets:disposal":"flush","amenity":"toilets"}]
 ]}

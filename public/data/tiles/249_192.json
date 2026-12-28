@@ -40,7 +40,7 @@
 ["n9712414460","t",34.87432,-83.81071,{"wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n9759931432","t",34.87062,-83.81007,{"wheelchair":"yes","amenity":"toilets"}],
 ["n9759931433","t",34.86923,-83.81025,{"amenity":"toilets"}],
-["w1524118463","t",34.70199,-83.73111,{"access":"yes","amenity":"toilets"}],
+["w1524118463","t",34.70199,-83.73111,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["w281481178","t",34.70141,-83.72292,{"amenity":"toilets"}],
 ["w301503275","t",34.70087,-83.72984,{"access":"yes","amenity":"toilets"}],
 ["w365914590","t",34.6422,-83.71587,{"amenity":"toilets"}],

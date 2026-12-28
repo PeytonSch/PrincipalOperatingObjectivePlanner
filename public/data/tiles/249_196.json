@@ -6,7 +6,7 @@
 ["n12528028019","t",34.50188,-81.95036,{"amenity":"toilets"}],
 ["n13056602232","w",34.948,-81.89005,{"amenity":"drinking_water"}],
 ["n13913031030","w",34.9468,-81.92062,{"amenity":"drinking_water"}],
-["n1629915553","t",34.5426,-81.96875,{"amenity":"toilets"}],
+["n1629915553","t",34.5426,-81.96875,{"access":"yes","amenity":"toilets"}],
 ["n1735880494","w",34.94748,-81.92157,{"name":"SRC drinking fountain","amenity":"drinking_water"}],
 ["n2707951690","t",34.60566,-81.66324,{"fee":"no","access":"yes","amenity":"toilets"}],
 ["n472463717","t",34.85466,-81.86443,{"amenity":"toilets"}],

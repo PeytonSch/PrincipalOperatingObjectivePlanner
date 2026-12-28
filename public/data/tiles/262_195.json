@@ -20,6 +20,8 @@
 ["n13483046962","t",41.25178,-82.30375,{"amenity":"toilets"}],
 ["n13513242060","t",41.33398,-82.48385,{"amenity":"toilets"}],
 ["n13623470838","t",41.41855,-82.32485,{"amenity":"toilets"}],
+["n14516620666","w",41.37766,-82.22488,{"amenity":"drinking_water"}],
+["n14516647216","t",41.37757,-82.22431,{"wheelchair":"yes","amenity":"toilets"}],
 ["n1707672294","w",41.29603,-82.15352,{"amenity":"drinking_water"}],
 ["n2351682190","w",41.28931,-82.21717,{"description":"Oberlin City Hall Available during regular business hours and during public meetings.","indoor":"yes","amenity":"drinking_water"}],
 ["n2351682193","w",41.28993,-82.21619,{"description":"Oberlin Public Library Available during regular business hours.","indoor":"yes","amenity":"drinking_water"}],

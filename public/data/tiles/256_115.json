@@ -12,7 +12,7 @@
 ["n12120522372","t",38.22745,-122.45724,{"amenity":"toilets"}],
 ["n12459289519","w",38.03792,-122.26989,{"fee":"no","access":"yes","amenity":"drinking_water"}],
 ["n12459290026","w",38.02036,-122.28394,{"amenity":"drinking_water"}],
-["n12534155683","t",38.2556,-122.14003,{"amenity":"toilets"}],
+["n12534155683","t",38.2556,-122.14003,{"access":"customers","wheelchair":"yes","changing_table":"no","amenity":"toilets"}],
 ["n12605404826","t",38.09742,-122.23449,{"amenity":"toilets"}],
 ["n12629472445","t",38.29702,-122.30331,{"name":"Public Restrooms","amenity":"toilets"}],
 ["n12677338960","t",38.05403,-122.15715,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],

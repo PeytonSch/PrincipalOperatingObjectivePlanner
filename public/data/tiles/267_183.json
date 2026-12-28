@@ -23,6 +23,8 @@
 ["n14133483735","t",43.75831,-88.43884,{"amenity":"toilets"}],
 ["n14136247172","t",43.79645,-88.00137,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["n14136247173","w",43.7964,-88.00137,{"amenity":"drinking_water"}],
+["n14511497558","t",43.69448,-88.16437,{"wheelchair":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14511497559","t",43.69377,-88.16467,{"wheelchair":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n246682237","t",43.69761,-88.08951,{"amenity":"toilets"}],
 ["n257100297","t",43.51948,-88.04666,{"amenity":"toilets"}],
 ["n264046909","t",43.74348,-88.10249,{"amenity":"toilets"}],
@@ -101,5 +103,5 @@
 ["w787819788","t",43.56131,-88.43171,{"operator":"State of Wisconsin DOT","fee":"no","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","drinking_water":"yes","amenity":"toilets"}],
 ["w787828004","t",43.55746,-88.42727,{"operator":"State of Wisconsin DOT","opening_hours":"24/7","fee":"no","wheelchair":"yes","changing_table":"yes","toilets:disposal":"flush","drinking_water":"yes","amenity":"toilets"}],
 ["w846734955","t",43.69488,-88.16495,{"amenity":"toilets"}],
-["w846734956","t",43.69148,-88.16692,{"wheelchair":"yes","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}]
+["w846734956","t",43.69148,-88.16692,{"wheelchair":"yes","changing_table":"no","unisex":"yes","toilets:disposal":"flush","amenity":"toilets"}]
 ]}

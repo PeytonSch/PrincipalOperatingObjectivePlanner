@@ -42,7 +42,7 @@
 ["n1921065091","t",41.82591,-72.79821,{"amenity":"toilets"}],
 ["n1959207215","t",41.74924,-72.78754,{"wheelchair":"yes","unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
 ["n2351682308","w",41.78,-72.7307,{"description":"library fountain in the lobby, open to visitors","indoor":"yes","amenity":"drinking_water"}],
-["n2913580685","t",41.76095,-72.73898,{"operator":"Whole Foods","fee":"no","wheelchair":"yes","amenity":"toilets"}],
+["n2913580685","t",41.76095,-72.73898,{"operator":"Whole Foods","fee":"no","access":"customers","wheelchair":"yes","amenity":"toilets"}],
 ["n3020743788","w",41.65155,-72.65677,{"amenity":"drinking_water"}],
 ["n3020743790","t",41.6517,-72.65767,{"amenity":"toilets"}],
 ["n343705499","t",41.79287,-72.78551,{"unisex":"yes","toilets:disposal":"chemical","amenity":"toilets"}],
@@ -119,5 +119,5 @@
 ["w896061705","t",41.58535,-72.64646,{"amenity":"toilets"}],
 ["w919979149","t",41.73668,-72.83516,{"amenity":"toilets"}],
 ["w959913085","t",41.73014,-72.58039,{"operator":"Glastonbury Parks and Recreation","access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w961412812","t",41.61545,-72.86101,{"amenity":"toilets"}]
+["w961412812","t",41.61545,-72.86101,{"toilets:disposal":"flush","amenity":"toilets"}]
 ]}

@@ -68,7 +68,7 @@
 ["n13196208561","w",46.79567,-71.22953,{"access":"yes","seasonal":"yes","amenity":"drinking_water"}],
 ["n13249972571","t",46.75067,-71.28835,{"wheelchair":"yes","changing_table":"yes","amenity":"toilets"}],
 ["n13261397592","t",46.86025,-71.00539,{"access":"yes","wheelchair":"limited","changing_table":"yes","amenity":"toilets"}],
-["n13268616696","w",46.88201,-71.18215,{"amenity":"water_point"}],
+["n13268616696","w",46.88201,-71.18205,{"amenity":"water_point"}],
 ["n13272565571","w",46.81168,-71.18374,{"operator":"Ville de Lévis","amenity":"drinking_water"}],
 ["n13352362306","t",46.80337,-71.21895,{"fee":"no","access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n13362475389","t",46.80688,-71.16957,{"amenity":"toilets"}],

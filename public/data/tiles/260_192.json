@@ -5,6 +5,7 @@
 ["n12898340454","t",40.05719,-83.7922,{"amenity":"toilets"}],
 ["n12898373512","w",40.05721,-83.79216,{"amenity":"drinking_water"}],
 ["n1424682735","t",40.10876,-83.76028,{"amenity":"toilets"}],
+["n14509006914","t",40.23824,-83.69664,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n3646593201","t",40.02793,-83.79837,{"fee":"no","access":"yes","toilets:disposal":"chemical","drinking_water":"no","amenity":"toilets"}],
 ["n3647861332","w",40.10964,-83.72349,{"amenity":"drinking_water"}],
 ["n3654552931","t",40.07696,-83.56518,{"amenity":"toilets"}],

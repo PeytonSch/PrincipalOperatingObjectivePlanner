@@ -4,5 +4,6 @@
 ["n5930578286","t",40.91072,-84.66109,{"amenity":"toilets"}],
 ["w1410544503","t",40.54566,-84.56605,{"opening_hours":"08:00-23:00","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1455013094","t",40.55262,-84.58252,{"amenity":"toilets"}],
-["w1511784104","t",40.55217,-84.54836,{"opening_hours":"08:00-23:00","access":"yes","amenity":"toilets"}]
+["w1511784104","t",40.55217,-84.54836,{"opening_hours":"08:00-23:00","access":"yes","amenity":"toilets"}],
+["w1597605445","t",40.55162,-84.58479,{"amenity":"toilets"}]
 ]}

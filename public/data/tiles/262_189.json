@@ -20,6 +20,7 @@
 ["n13911349522","w",41.11713,-85.14806,{"amenity":"drinking_water"}],
 ["n14357213017","t",41.13838,-85.16532,{"fee":"no","access":"permissive","changing_table":"yes","toilets:disposal":"flush","drinking_water":"no","amenity":"toilets"}],
 ["n14389853082","t",41.4923,-85.37478,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14528828129","t",41.11976,-85.2009,{"toilets:disposal":"chemical","amenity":"toilets"}],
 ["n1629369156","t",41.23364,-85.32466,{"amenity":"toilets"}],
 ["n343609310","t",41.23367,-85.32461,{"amenity":"toilets"}],
 ["n5213530824","w",41.14405,-85.09915,{"amenity":"drinking_water"}],

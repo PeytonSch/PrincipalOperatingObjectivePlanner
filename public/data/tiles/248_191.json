@@ -205,6 +205,7 @@
 ["w1318178487","t",34.02889,-84.14085,{"opening_hours":"sunrise-sunset","access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1323242073","t",34.02025,-84.23232,{"amenity":"toilets"}],
 ["w1380939430","t",34.09705,-84.23484,{"fee":"no","access":"yes","drinking_water":"no","amenity":"toilets"}],
+["w1595111219","t",34.16754,-84.439,{"toilets:disposal":"chemical","amenity":"toilets"}],
 ["w224456759","t",34.11441,-84.15652,{"amenity":"toilets"}],
 ["w224456763","t",34.11448,-84.15648,{"amenity":"toilets"}],
 ["w224707514","t",34.12982,-84.11759,{"name":"Windermere Park Restrooms","wheelchair":"yes","amenity":"toilets"}],

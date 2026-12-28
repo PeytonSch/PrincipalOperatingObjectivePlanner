@@ -6,5 +6,5 @@
 ["n9986843478","t",60.1949,-149.58771,{"amenity":"toilets"}],
 ["w1090319275","t",60.1888,-149.63111,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["w1090319276","t",60.18865,-149.63146,{"fee":"no","access":"yes","changing_table":"yes","toilets:disposal":"flush","amenity":"toilets"}],
-["w1425367110","t",60.19098,-149.61803,{"operator":"National Park Service","amenity":"toilets"}]
+["w1425367110","t",60.19095,-149.61815,{"operator":"National Park Service","amenity":"toilets"}]
 ]}

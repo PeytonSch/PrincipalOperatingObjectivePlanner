@@ -96,7 +96,7 @@
 ["n9938204801","t",36.09561,-81.82917,{"amenity":"toilets"}],
 ["w1065000266","t",36.08783,-81.84144,{"wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["w1147492683","t",36.19416,-81.7092,{"access":"customers","amenity":"toilets"}],
-["w1202925187","t",36.20011,-81.67632,{"amenity":"toilets"}],
+["w1202925187","t",36.20012,-81.67629,{"amenity":"toilets"}],
 ["w1210298271","t",36.20165,-81.66847,{"access":"permissive","toilets:disposal":"flush","indoor":"room","amenity":"toilets"}],
 ["w227992815","t",36.14993,-81.69148,{"name":"Carriage Barn","amenity":"toilets"}],
 ["w232090728","t",36.21068,-81.67148,{"operator":"Town of Boone","amenity":"toilets"}],

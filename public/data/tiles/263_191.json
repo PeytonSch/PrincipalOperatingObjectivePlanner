@@ -3,6 +3,8 @@
 ["n12957120938","t",41.55247,-84.13115,{"amenity":"toilets"}],
 ["n12978792337","t",41.55546,-84.13864,{"toilets:disposal":"chemical","amenity":"toilets"}],
 ["n12978792348","w",41.55243,-84.13115,{"drinking_water":"seasonal","amenity":"drinking_water"}],
+["n14516416667","t",41.60546,-84.40783,{"amenity":"toilets"}],
+["n14516416668","t",41.60337,-84.4077,{"amenity":"toilets"}],
 ["n2649136474","t",41.59487,-84.15202,{"amenity":"toilets"}],
 ["n2649136570","t",41.59567,-84.15142,{"amenity":"toilets"}],
 ["n2649136623","t",41.59626,-84.15307,{"amenity":"toilets"}],

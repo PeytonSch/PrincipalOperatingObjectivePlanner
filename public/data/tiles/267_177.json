@@ -19,6 +19,8 @@
 ["n14027698091","t",43.8579,-91.27061,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}],
 ["n14173960086","w",43.81685,-91.31044,{"amenity":"drinking_water"}],
 ["n14375201526","w",43.82109,-91.22514,{"access":"yes","amenity":"drinking_water"}],
+["n14503027142","t",43.60549,-91.28038,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
+["n14503027143","t",43.60532,-91.28088,{"toilets:disposal":"pitlatrine","amenity":"toilets"}],
 ["n1988778172","w",43.81715,-91.23471,{"amenity":"drinking_water"}],
 ["n4222429807","t",43.9068,-91.23708,{"amenity":"toilets"}],
 ["n4222576163","t",43.8597,-91.20131,{"amenity":"toilets"}],

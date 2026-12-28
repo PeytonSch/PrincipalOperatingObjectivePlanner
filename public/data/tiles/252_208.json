@@ -9,6 +9,7 @@
 ["n14073427343","w",36.2607,-75.786,{"operator":"Pine Island Owner's Association","access":"residents","bottle":"no","indoor":"no","amenity":"drinking_water"}],
 ["n14084660939","w",36.37587,-75.83081,{"fee":"no","access":"yes","wheelchair":"yes","bottle":"yes","amenity":"drinking_water"}],
 ["n14084660940","t",36.37587,-75.83083,{"access":"yes","wheelchair":"yes","toilets:disposal":"flush","amenity":"toilets"}],
+["n14503769201","w",36.15843,-75.75077,{"amenity":"drinking_water"}],
 ["n4117771193","t",36.02066,-75.6675,{"wheelchair":"yes","amenity":"toilets"}],
 ["n4346173227","t",36.37397,-75.82815,{"access":"yes","wheelchair":"yes","amenity":"toilets"}],
 ["n5721645526","t",36.16511,-75.7537,{"operator":"Town of Duck, NC","fee":"no","access":"yes","wheelchair":"yes","toilets:disposal":"flush","drinking_water":"yes","amenity":"toilets"}],

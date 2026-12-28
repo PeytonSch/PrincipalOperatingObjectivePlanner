@@ -17,5 +17,6 @@
 ["n7681847369","t",46.21509,-93.88195,{"amenity":"toilets"}],
 ["n7681847370","t",46.21426,-93.88241,{"amenity":"toilets"}],
 ["w1259523120","t",46.48361,-93.99795,{"name":"pit toilet","wheelchair":"yes","unisex":"yes","toilets:disposal":"pitlatrine","amenity":"toilets"}],
-["w1305622103","t",46.47971,-93.95627,{"amenity":"toilets"}]
+["w1305622103","t",46.47971,-93.95627,{"amenity":"toilets"}],
+["w1316528587","t",46.12895,-93.74147,{"access":"yes","toilets:disposal":"flush","amenity":"toilets"}]
 ]}

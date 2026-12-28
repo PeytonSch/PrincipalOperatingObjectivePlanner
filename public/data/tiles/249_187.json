@@ -7,5 +7,5 @@
 ["n13790874131","t",34.95309,-86.49841,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["n13790874132","t",34.95309,-86.49838,{"toilets:disposal":"flush","amenity":"toilets"}],
 ["n9660996547","t",34.57375,-86.22092,{"amenity":"toilets"}],
-["w486979021","t",34.89196,-86.44585,{"amenity":"toilets"}]
+["w486979021","t",34.89196,-86.44585,{"access":"yes","amenity":"toilets"}]
 ]}
